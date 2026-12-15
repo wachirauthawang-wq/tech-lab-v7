@@ -1,0 +1,20 @@
+<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TECH LAB | M.2</title><link rel="stylesheet" href="style.css"><header><b>⚡ TECH LAB <small> / M.2</small></b><nav><button onclick="home()">ทุก CASE</button><button onclick="catalog('equipment')">อุปกรณ์</button><button onclick="catalog('blocks')">บล็อก</button><button onclick="document.documentElement.requestFullscreen?.()">เต็มจอ</button></nav></header><main id="main"></main><footer id="foot"></footer><script src="data.js"></script><script src="manifest.js"></script><script src="case-guides.js"></script><dialog id="block-presentation" aria-labelledby="presentation-title">
+  <header class="presentation-header">
+    <h2 id="presentation-title"></h2>
+    <button type="button" data-presentation="close" aria-label="ปิดโหมดนำเสนอ">ปิด ×</button>
+  </header>
+  <div class="presentation-stage" tabindex="0"></div>
+  <div class="presentation-bottom">
+  <aside class="presentation-note" aria-label="คำอธิบายขั้นนี้">
+    <div><span class="presentation-note-label">หาในหมวด </span><strong class="presentation-category"></strong></div>
+    <p class="presentation-meaning"></p>
+  </aside>
+  <div class="presentation-controls">
+    <button type="button" data-presentation="first">เริ่มใหม่</button>
+    <button type="button" data-presentation="back">← ย้อนขั้น</button>
+    <output aria-live="polite"></output>
+    <button type="button" data-presentation="next">เผยขั้นถัดไป →</button>
+  </div>
+  </div>
+</dialog>
+<script src="ipo.js"></script><script src="smart-light-steps.js"></script><script src="case-steps.js"></script><script src="app.js"></script></html>
